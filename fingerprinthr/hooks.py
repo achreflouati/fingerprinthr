@@ -1,25 +1,20 @@
 app_name = "fingerprinthr"
-app_title = "application detecte les finger "
-app_publisher = "achref louati "
-app_description = "fingerprint template"
+app_title = "Fingerprint HR"
+app_publisher = "achref louati"
+app_description = "PWA HR avec authentification par empreinte digitale (fork de HRMS)"
 app_email = "lsi.louati@gmail.com"
 app_license = "mit"
+required_apps = ["frappe/hrms"]
 
-# Apps
-# ------------------
-
-# required_apps = []
-
-# Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "fingerprinthr",
-# 		"logo": "/assets/fingerprinthr/logo.png",
-# 		"title": "application detecte les finger ",
-# 		"route": "/fingerprinthr",
-# 		"has_permission": "fingerprinthr.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "fingerprinthr",
+		"logo": "/assets/hrms/images/frappe-hr-logo.svg",
+		"title": "Fingerprint HR",
+		"route": "/fingerprinthr",
+		"has_permission": "hrms.hr.utils.check_app_permission",
+	}
+]
 
 # Includes in <head>
 # ------------------
