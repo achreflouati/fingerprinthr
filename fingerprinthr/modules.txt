@@ -1,1 +1,0 @@
-application detecte les finger 
